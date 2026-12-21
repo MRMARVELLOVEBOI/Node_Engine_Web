@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Node Engine — Desktop VFX Node Compositor</title>
+  <meta name="description" content="32-bit float linear RGBA + depth.Z desktop VFX node compositor for Windows x64 & Linux x86_64. 278 nodes (NK + Fusion FS), 2D/3D Workspace Pro, AI Roto Engine & Hub Launcher." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <span class="brand-mark">N</span>
+      <span class="brand-text">
+        <strong>NODE ENGINE</strong>
+        <small>V1.0.5 · VFX COMPOSITOR</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#editions">Editions</a>
+      <a href="#catalog">Nodes</a>
+      <a href="#shortcuts">Shortcuts</a>
+      <a class="btn btn-sm" href="https://github.com/MRMARVELLOVEBOI/Node_Engine/releases" target="_blank" rel="noopener">Download</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="badge-row">
+          <span class="pill pill-red">V1.0.5 DEV PREVIEW</span>
+          <span class="pill">278+ NODES</span>
+          <span class="pill">WIN64 &amp; LINUX</span>
+        </div>
+        <h1>Build Movie-Level VFX<br /><span>Inside One Fast Node Graph</span></h1>
+        <p class="lead">
+          Native PySide6/Qt6 desktop compositor &amp; Premiere-style video editor with 32-bit float linear RGBA + <code>depth.Z</code>,
+          Nuke-style <code>NK</code> &amp; Fusion-style <code>FS</code> node suites, <strong>110 dynamic VFX plugins</strong>,
+          <strong>COMP | EDIT</strong> page switching, 3D Workspace Pro, Planar Tracking, Interactive AI Roto, CLI headless rendering, and Hub Launcher.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/MRMARVELLOVEBOI/Node_Engine/releases/latest" target="_blank" rel="noopener">↓ Download Node Engine</a>
+          <a class="btn btn-ghost" href="https://github.com/MRMARVELLOVEBOI/Node_Engine/releases/tag/LauncherV1.0.3" target="_blank" rel="noopener">Hub Launcher V1.0.3</a>
+        </div>
+        <p class="sub-note">Need a Pro or Studio license key? DM on Discord: <button class="copy-btn" id="copyDiscordHero" type="button" title="Copy Discord username">loveboiiyppan ⧉</button></p>
+      </div>
+
+      <div class="hero-visual" aria-label="Interactive Before and After VFX compositing preview">
+        <div class="compare-frame" id="compareFrame">
+          <canvas id="canvasBefore" width="640" height="360"></canvas>
+          <div class="compare-after-wrap" id="afterWrap">
+            <canvas id="canvasAfter" width="640" height="360"></canvas>
+          </div>
+          <span class="cmp-label cmp-left">RAW PLATE</span>
+          <span class="cmp-label cmp-right">GRADED COMP</span>
+          <div class="cmp-handle" id="cmpHandle" role="slider" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55" tabindex="0"></div>
+        </div>
+        <p class="caption">Drag the slider to compare raw plate vs. graded glow + halation comp.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2>Engineered for Speed &amp; Real Shots</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Ed25519 Signed Keys</h3>
+          <p>Per-user offline cryptographically signed <code>NE1-…</code> keys with expiry and optional device binding, verified in pure Python.</p>
+        </article>
+        <article class="card">
+          <h3>Planar Tracker &amp; Roto V2</h3>
+          <p>ORB + RANSAC 4-corner planar homography baking to <code>CornerPin2D</code>, plus interactive point-prompt segmentation with feathering.</p>
+        </article>
+        <article class="card">
+          <h3>Multi-Layer OpenEXR 3.x</h3>
+          <p>Write and read named AOVs (<code>RGBA</code>, <code>depth.Z</code>, <code>diffuse</code>, <code>specular</code>) in ZIP-compressed float32/half EXRs.</p>
+        </article>
+        <article class="card">
+          <h3>CLI Render &amp; Webhooks</h3>
+          <p>Headless batch rendering via <code>--render shot.ne</code> with live ETA and automated Discord Webhook finish notifications.</p>
+        </article>
+        <article class="card">
+          <h3>Dual-Monitor &amp; LUT Viewer</h3>
+          <p>Tear-off floating viewer (<code>Shift+F</code>) with screen picker, fullscreen, live EV, gamma, ACES Filmic, False Color, and Zebra clip overlays.</p>
+        </article>
+        <article class="card">
+          <h3>Auto-Save &amp; Audio Sync</h3>
+          <p>Crash-recovery snapshots every 2 minutes, <code>.ne</code> double-click association, synced WAV/FFmpeg audio playback, and 4 built-in demo comps.</p>
+        </article>
+        <article class="card">
+          <h3>110 VFX Plugins &amp; Drag-Drop</h3>
+          <p>11 plugin categories with direct drag-and-drop onto empty Graph, any Node (inline splice), or Viewer—creating nodes under each plugin’s exact name.</p>
+        </article>
+        <article class="card">
+          <h3>COMP | EDIT Video Suite</h3>
+          <p>Premiere Pro–inspired 4-quadrant <code>EDIT</code> page right beside <code>COMP</code>: multitrack timeline, trim/razor, transitions, stereo dB meters, SRT/WebVTT &amp; MP4/GIF export.</p>
+        </article>
+        <article class="card">
+          <h3>Assistants &amp; Review Pipeline</h3>
+          <p>10 VFX Assistants (Smart Screen Replace, Comp Check, Auto AOV, Shot Match, Depth Focus), 50 Production Pipeline tools &amp; 50 Cross-App Workflows.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="editions" class="section">
+      <h2>Three Editions — One Download</h2>
+      <p class="section-sub">Every download starts in <strong>Base Node Engine</strong>. Activate a signed Pro or Studio key anytime inside Setup, the app, or Hub Launcher.</p>
+      <div class="grid-3">
+        <article class="tier">
+          <div class="tier-head">
+            <span class="pill">DEFAULT</span>
+            <h3>Base Node Engine</h3>
+            <p class="tier-count">129 nodes</p>
+          </div>
+          <ul>
+            <li>Core 2D compositing &amp; merging</li>
+            <li>Grading, filters, transforms &amp; text</li>
+            <li>Vector Roto, RotoPaint &amp; basic keyers</li>
+            <li>Free out of the box</li>
+          </ul>
+          <a class="btn btn-ghost full" href="https://github.com/MRMARVELLOVEBOI/Node_Engine/releases/latest" target="_blank" rel="noopener">Download Free</a>
+        </article>
+        <article class="tier tier-pro">
+          <div class="tier-head">
+            <span class="pill pill-red">PRO KEY</span>
+            <h3>Node Engine</h3>
+            <p class="tier-count">264+ nodes</p>
+          </div>
+          <ul>
+            <li>Full 3D Workspace (<code>ReadGeo</code>, <code>Project3D</code>)</li>
+            <li>Planar Tracker, CameraTracker &amp; Optical Flow</li>
+            <li>Keylight, Primatte, Cryptomatte &amp; OCIO</li>
+            <li>Fusion <code>FS</code> 2D tools &amp; warps</li>
+          </ul>
+          <button class="btn btn-primary full copy-trigger" type="button" data-copy="loveboiiyppan">DM loveboiiyppan for Key</button>
+        </article>
+        <article class="tier tier-studio">
+          <div class="tier-head">
+            <span class="pill pill-red">STUDIO KEY</span>
+            <h3>Node Engine Studio</h3>
+            <p class="tier-count">278+ nodes (all)</p>
+          </div>
+          <ul>
+            <li>Everything in Pro + AI Roto Engine</li>
+            <li>Fusion Particles (<code>pEmitterFS</code>, <code>pRenderFS</code>)</li>
+            <li>Deep / Stereo / ZToNormals &amp; UDIM</li>
+            <li>Render Queue Manager &amp; User Fuses</li>
+          </ul>
+          <button class="btn btn-primary full copy-trigger" type="button" data-copy="loveboiiyppan">DM loveboiiyppan for Key</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="section-bar">
+        <div>
+          <h2>Node Catalog</h2>
+          <p class="section-sub">Search across 13 categories (12 <code>NK</code> + Fusion <code>FS</code>).</p>
+        </div>
+        <input id="nodeSearch" class="search" type="search" placeholder="Search nodes (e.g. Cryptomatte, Glow, pEmitterFS)…" aria-label="Search node catalog" />
+      </div>
+      <div id="catalogGrid" class="catalog-grid"></div>
+    </section>
+
+    <section id="shortcuts" class="section">
+      <div class="section-bar">
+        <h2>Keyboard Shortcuts</h2>
+        <input id="shortcutSearch" class="search" type="search" placeholder="Filter shortcuts…" aria-label="Filter keyboard shortcuts" />
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Context</th><th>Shortcut</th><th>Action</th></tr>
+          </thead>
+          <tbody id="shortcutBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Node Engine</strong> · MIT License · By <strong>MR MARVL LOVE BOI</strong> · <a href="https://github.com/MRMARVELLOVEBOI/Node_Engine" target="_blank" rel="noopener">GitHub</a> · Discord: <button class="copy-btn" type="button" data-copy="loveboiiyppan">loveboiiyppan ⧉</button></p>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
