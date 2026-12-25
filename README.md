@@ -4,7 +4,7 @@ Static Red & Black landing page for **Node Engine** (Desktop VFX Node Compositor
 
 - **Main Releases:** [MRMARVELLOVEBOI/Node_Engine Releases](https://github.com/MRMARVELLOVEBOI/Node_Engine/releases)
 - **Hub Launcher:** [LauncherV1.0.3](https://github.com/MRMARVELLOVEBOI/Node_Engine/releases/tag/LauncherV1.0.3)
-- **License Keys (Pro / Studio):** DM `loveboiiyppan` on Discord
+- **Mode:** One Full App — all nodes & features unlocked (MIT License, no keys required)
 
 ## Contents
 
